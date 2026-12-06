@@ -49,8 +49,8 @@ Needs Xcode Command Line Tools (`xcode-select --install`) and Python 3 — no Xc
 ```sh
 git clone https://github.com/dstudiolabs/ds-ailimitcontrol.git
 cd ds-ailimitcontrol
-bin/build.sh ai-limits                # → build/ai-limits/DS AiLimitControl.app (this Mac’s architecture)
-bin/build.sh ai-limits --universal    # arm64 + x86_64
+bin/build.sh ai-limits               # → build/ai-limits/DS AiLimitControl.app
+bin/build.sh ai-limits --universal   # arm64 + x86_64
 ```
 
 Without a signing certificate the app is signed ad-hoc (`SIGN_ID=-`); set `SIGN_ID="Developer ID Application: …"` to use yours.
