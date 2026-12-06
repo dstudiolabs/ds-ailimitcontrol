@@ -37,7 +37,9 @@ The app is signed with a Developer ID and notarized by Apple.
 **Homebrew:**
 
 ```sh
-brew install --cask dstudiolabs/tap/ds-ailimitcontrol
+brew tap dstudiolabs/tap
+brew trust dstudiolabs/tap   # Homebrew 5 asks to trust third-party taps once
+brew install --cask ds-ailimitcontrol
 ```
 
 Requires macOS 14.0 or later, Apple Silicon or Intel.
@@ -68,7 +70,7 @@ the build if a string is missing in any language.
 **DS AiLimitControl** — Скільки тижневого й п’ятигодинного ліміту підписки Claude і ChatGPT (Codex) лишилось — прямо в рядку меню. Попередження на 75% і 90%. Безкоштовно.
 
 - Завантажити: [DS-AiLimitControl.dmg](https://github.com/dstudiolabs/ds-ailimitcontrol/releases/latest/download/DS-AiLimitControl.dmg) (або [.zip](https://github.com/dstudiolabs/ds-ailimitcontrol/releases/latest/download/DS-AiLimitControl.zip)), macOS 14.0+, Apple Silicon і Intel.
-- Через Homebrew: `brew install --cask dstudiolabs/tap/ds-ailimitcontrol`
+- Через Homebrew: `brew tap dstudiolabs/tap && brew trust dstudiolabs/tap && brew install --cask ds-ailimitcontrol`
 - Сторінка програми: <https://dstudio.com.ua/soft/ds-ailimitcontrol/>
 
 Безкоштовно, відкритий код (MIT). Працює на вашому Mac, без наших серверів.
