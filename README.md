@@ -10,12 +10,10 @@ How much of your weekly and 5-hour Claude and ChatGPT (Codex) subscription limit
 **Download for macOS:** [DS-AiLimitControl.dmg](https://github.com/dstudiolabs/ds-ailimitcontrol/releases/latest/download/DS-AiLimitControl.dmg) · **for Windows:** [DS-AiLimitControl-Setup.exe](https://github.com/dstudiolabs/ds-ailimitcontrol/releases/latest/download/DS-AiLimitControl-Setup.exe) · [all files](https://github.com/dstudiolabs/ds-ailimitcontrol/releases)
 
 <p align="center">
-  <img src="docs/en-03-panel-normal.png" width="30.8%" alt="DS AiLimitControl — menu bar panel" title="DS AiLimitControl — menu bar panel">
-  <img src="docs/en-08-settings-general.png" width="57.8%" alt="DS AiLimitControl — settings: general" title="DS AiLimitControl — settings: general">
-</p>
-<p align="center">
-  <img src="docs/en-06-panel-mixed.png" width="22.5%" alt="DS AiLimitControl — menu bar panel (one service low)" title="DS AiLimitControl — menu bar panel (one service low)">
-  <img src="docs/en-05-panel-nologin.png" width="19.5%" alt="DS AiLimitControl — menu bar panel (not signed in)" title="DS AiLimitControl — menu bar panel (not signed in)">
+  <img src="docs/en-03-panel-normal.png" width="22.7%" alt="DS AiLimitControl — menu bar panel" title="DS AiLimitControl — menu bar panel">
+  <img src="docs/en-06-panel-mixed.png" width="16.5%" alt="DS AiLimitControl — menu bar panel (one service low)" title="DS AiLimitControl — menu bar panel (one service low)">
+  <img src="docs/en-05-panel-nologin.png" width="14.3%" alt="DS AiLimitControl — menu bar panel (not signed in)" title="DS AiLimitControl — menu bar panel (not signed in)">
+  <img src="docs/en-08-settings-general.png" width="42.5%" alt="DS AiLimitControl — settings: general" title="DS AiLimitControl — settings: general">
 </p>
 
 Your menu bar shows how much of your weekly subscription limit is left: “C 79%  G 45%”. Open the panel to see when it resets, what’s left in the 5-hour window, and separately for Opus or Sonnet. And alerts come early, not when it’s too late.
